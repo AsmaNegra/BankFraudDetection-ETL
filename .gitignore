@@ -1,0 +1,96 @@
+# Talend Project Files
+*.class
+*.jar
+*.zip
+target/
+build/
+*.o
+*.so
+
+# IDE & Editor
+.eclipse/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Talend Specific
+recycle_bin.index
+talend.project
+*.log
+*.tmp
+temp/
+
+# Build artifacts
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Credentials & Secrets
+*.connection
+credentials.properties
+*.properties.local
+.env
+.env.local
+secrets/
+connection*.xml
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# Generated Documentation
+*.generated
+*.bak
+
+# Workspace Settings
+.classpath
+.project
+.settings/
+
+# Node/NPM (if using any Node tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (if mixing with Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Ignore large files (optional)
+*.csv.bak
+*.csv.archive
+
